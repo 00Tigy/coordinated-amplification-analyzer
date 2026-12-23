@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Downloaded data and local outputs
+/University of Helsinki/
+/TGDataset/
+/TeraGram/
+/TelegramChannelsGraphDataset/
+/fingerprints/detection_results.jsonl
+/experimental_runs/
+*.zip
+*.tar.gz
